@@ -1,0 +1,1 @@
+Vue: Offer the exact values of literal unions as control options
