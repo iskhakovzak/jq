@@ -7,11 +7,12 @@
 | Issues        | -
 | License       | MIT
 
-`title(true)` finds the start of a word with `\b.`. In the PCRE versions that PHP 8.2 and 8.3 bundle, `\w` doesn't match combining marks, so there is a word boundary between a mark and the next letter, and that letter is uppercased (with `u()`, this happens for the marks that have no precomposed form):
+`UnicodeString` cuts the start or the end to compare by the byte length of the needle, but a letter and its other case can differ in byte length: `ß` takes 2 bytes and `ẞ` takes 3. With `ignoreCase()`, the comparison then runs on the wrong part of the string:
 
 | | before | after
 | --- | --- | ---
-| `u('за́мок двери')->title(true)` | `За́Мок Двери` | `За́мок Двери`
-| `u('ŞEHİR')->lower()->title(true)` | `Şehi̇R` | `Şehi̇r`
+| `u('STRAẞE')->ignoreCase()->startsWith('straße')` | `false` | `true`
+| `u('Maß.')->ignoreCase()->endsWith('ẞ')` | `true` | `false`
+| `u('HAUPTSTRAẞE')->ignoreCase()->ensureEnd('straße')` | `HAUPTSTRAẞEstraße` | `HAUPTSTRAẞE`
 
-Since PCRE2 10.43, `\w` matches non-spacing marks, so with the version bundled in PHP 8.4 only spacing and enclosing marks are still affected. Similar to #71027.
+The part to compare is now cut by the number of code points of the needle. For these strings, `equalsTo()`, `indexOf()` and `CodePointString` already gave the right result.

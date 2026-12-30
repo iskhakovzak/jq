@@ -1,1 +1,1 @@
-[String] Fix title() uppercasing the letter after a combining mark
+[String] Fix case-insensitive startsWith() and endsWith() when case variants differ in byte length
