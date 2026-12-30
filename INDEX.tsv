@@ -11,3 +11,5 @@ coder/code-server	main	fix/proxy-domain-case	code-server
 QwikDev/qwik	main	fix/svg-unitless-styles	qwik
 composer/composer	main	fix/init-default-name-separators	composer
 twigphp/Twig	3.x	fix/intl-number-filters-null	twig
+# C. NEW DRAFT PR (gh pr create --draft ...)
+pnpm/pnpm	main	fix/semver-subset-hyphen-wildcard	pnpm
