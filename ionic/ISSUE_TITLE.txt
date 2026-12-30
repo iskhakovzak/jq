@@ -1,0 +1,1 @@
+bug: datetime ignores ISO 8601 values whose fractional seconds are not exactly 3 digits

@@ -1,1 +1,0 @@
-[String] Fix case-insensitive startsWith() and endsWith() when case variants differ in byte length
