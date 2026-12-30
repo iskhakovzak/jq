@@ -15,6 +15,7 @@ The export writes a block without text as its marker alone, and the end of the e
 ## Changes
 
 - `markdownToHtml.ts`: an ATX heading can be empty (`#`, `## `); a list marker or a task checkbox can end its line (`*`, `1.`, `- [ ]`); in a list, a line with only a marker starts an item instead of continuing the paragraph of the item before it. Child lines of an item that ends at its marker are read from one column after the marker.
+- A line with only a list marker (indented at most three spaces) and no `>` ends a quote and starts a list after it (`> - a⏎-`), as in CommonMark. It was read as text of the quote.
 - Tests in `markdownToHtml.test.ts`, round trip cases in `markdown.browser.test.ts`, and CommonMark examples 281, 283, 284 and 285 in `markdownToHtml.commonmark.test.ts`.
 
 ## Impact
@@ -32,7 +33,7 @@ I also compared the old and the new parser on 23,218 different Markdown files co
 
 ## Testing
 
-- `vp test --run src/api/parsers/markdown/` in `packages/core`: 227 pass; 14 of the 19 new cases fail without the fix, the other 5 pin what must not change.
+- `vp test --run src/api/parsers/markdown/` in `packages/core`: 230 pass; 16 of the 22 new cases fail without the fix, the other 6 pin what must not change.
 - `markdown.browser.test.ts` in local Chromium (`browser-local`): 29 pass; the 5 new round trip cases fail without the fix.
 - All Node tests of `packages/core` pass. `vp lint --type-aware` and `vp fmt --check` pass on the touched files.
 - Not run: the Docker browser matrix (Firefox, WebKit, mobile).

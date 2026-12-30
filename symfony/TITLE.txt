@@ -1,0 +1,1 @@
+[String] Keep combining marks in camel(), pascal(), snake() and kebab()
