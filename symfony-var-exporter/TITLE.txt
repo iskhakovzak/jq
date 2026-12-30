@@ -1,0 +1,1 @@
+[VarExporter] Fix exporting exceptions that have a previous exception
