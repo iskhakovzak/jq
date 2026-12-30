@@ -1,1 +1,0 @@
-Fix missing LSP diagnostics for files with special characters in their path
