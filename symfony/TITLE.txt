@@ -1,1 +1,0 @@
-[Translation] Fix pseudo-localization doubling `<br>` tags when parsing HTML
