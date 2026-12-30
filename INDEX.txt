@@ -1,4 +1,0 @@
-Replies for violentmonkey/violentmonkey#2812, review by tophf. Post each file as a reply in the matching review thread.
-1-regex.md -> thread whose comment starts "There seems to be multiple rechecks"
-2-whole-url.md -> thread whose comment starts "Or just drop RE_HOST_LABEL"
-3-parse-script.md -> thread whose comment starts "Actually, I'm not sure we should do it here"

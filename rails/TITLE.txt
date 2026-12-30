@@ -1,0 +1,1 @@
+Don't highlight a part of a character reference

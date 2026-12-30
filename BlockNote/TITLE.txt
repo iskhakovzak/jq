@@ -1,0 +1,1 @@
+fix(core): keep headings and list items without text when parsing Markdown
