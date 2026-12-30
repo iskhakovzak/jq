@@ -1,0 +1,10 @@
+# upstream	base	head (iskhakovzak:<branch>)	dir
+nim-lang/Nim	devel	fix/wrapwords-leading-newline	Nim
+rollup/rollup	master	fix/jsx-multiple-spread-attributes	rollup
+symfony/symfony	7.4	fix/validator-url-marks-in-query-and-fragment	symfony
+eternnoir/pyTelegramBotAPI	master	fix/reply-keyboard-markup-keyboard-objects	pyTelegramBotAPI
+jqlang/jq	master	fix/error-message-nul	jq
+violentmonkey/violentmonkey	master	fix/match-idn-host	violentmonkey
+mozilla/pdf.js	master	fix/content-disposition-rfc2231-continuations	pdf.js
+mui/material-ui	master	fix/avatar-alt-fallback-grapheme	material-ui
+tailwindlabs/tailwindcss	main	fix/theme-function-quoted-path-with-modifier	tailwindcss
