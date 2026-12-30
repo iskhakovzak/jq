@@ -1,1 +1,0 @@
-Prerender requests a different path for a route with an encoded reserved character (`/tags/c%23` is fetched as `/tags/c%2523`)
