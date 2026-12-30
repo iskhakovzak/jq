@@ -1,0 +1,1 @@
+Fix the Intl number filters triggering a PHP deprecation on null
