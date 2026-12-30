@@ -1,0 +1,1 @@
+[String] Fix ascii() replacing some transliterated letters with a question mark
