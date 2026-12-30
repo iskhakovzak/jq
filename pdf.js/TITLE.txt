@@ -1,1 +1,0 @@
-Decode all `filename*N*` continuation segments with the charset of the first one

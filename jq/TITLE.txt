@@ -1,1 +1,0 @@
-Do not cut off the message of an uncaught error at a NUL

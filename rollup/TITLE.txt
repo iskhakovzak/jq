@@ -1,1 +1,0 @@
-Merge multiple JSX spread attributes into one props object

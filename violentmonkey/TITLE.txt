@@ -1,1 +1,0 @@
-fix: match IDN hosts in @match, @exclude-match, blacklist

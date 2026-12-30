@@ -1,1 +1,0 @@
-Allow an opacity modifier after a quoted path in `theme(…)`

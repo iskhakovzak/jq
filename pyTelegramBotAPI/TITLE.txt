@@ -1,1 +1,0 @@
-Serialize KeyboardButton objects passed to the ReplyKeyboardMarkup constructor

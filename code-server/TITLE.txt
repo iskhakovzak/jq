@@ -1,1 +1,0 @@
-Match proxy domains case-insensitively
